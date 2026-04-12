@@ -1,10 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
 import categoryReducer from "./categoriesSlice";
 import animalReducer from "./animalSlice";
+import clientReducer from "./ClientSlice"
 export const store = configureStore({
   reducer: {
     categories: categoryReducer,
     animals: animalReducer,
+    client: clientReducer,
   },
 });
 

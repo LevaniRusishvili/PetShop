@@ -1,11 +1,14 @@
 // App.tsx
+import { Route, Routes } from "react-router-dom";
 import AdminDashboard from "./admin/pages/AdminDashboard"
+import ClientDashboard from "./client/pages/ClientDashboard";
 
 const App = () => {
   return (
-    <div className="min-h-screen flex flex-col items-center bg-gray-50 ">
-      <AdminDashboard />
-    </div>
+   <Routes>
+ <Route path = "/admin" element = {<AdminDashboard/>}/>
+ <Route path = "/client" element = {<ClientDashboard/>}/>
+   </Routes>
   );
 }
 
